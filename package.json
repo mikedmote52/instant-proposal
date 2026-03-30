@@ -1,0 +1,8 @@
+{
+  "name": "instant-proposal",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
